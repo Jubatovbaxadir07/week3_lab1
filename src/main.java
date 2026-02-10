@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.Scanner;
 
 public class main {
@@ -67,4 +68,100 @@ public class main {
 //            }
 //            return (int)(small);
 //        }
+
+    //problem 5
+//    public static void main(String[] args){
+//        Scanner input = new Scanner(System.in);
+//        System.out.print("Enter a string: ");
+//        String s = input.nextLine();
+//        System.out.print(sort(s));
+//    }
+//    public static String sort(String s) {
+//        char[] arr = s.toCharArray();
+//        for (int i = 0; i<s.length() - 1; i++) {
+//            for (int j = 0; j<s.length() - i - 1; j++) {
+//                if (arr[j] > arr[j+1]) {
+//                    char temp = arr[j];
+//                    arr[j] = arr[j+1];
+//                    arr[j+1] = temp;
+//                }
+//            }
+//        }
+//        s = new String(arr);
+//        return s;
+//    }
+
+    //Problem 6
+//        public static void main(String[] args) {
+//            Scanner input = new Scanner(System.in);
+//            System.out.print("Enter array size: ");
+//            int n = input.nextInt();
+//            int[] arr = new int[n];
+//            System.out.println("Enter " + n + " integers:");
+//            for (int i = 0; i<n; i++) {
+//                arr[i] = input.nextInt();
+//            }
+//            if (isConsecutiveFour(arr)) {
+//                System.out.print("The list has consecutive fours");
+//            }
+//            else System.out.print("The list does not have consecutive fours");
+//        }
+//        public static boolean isConsecutiveFour(int[] values) {
+//            int count = 1;
+//            for (int i = 0; i< values.length - 1; i++) {
+//                if (count == 4) {
+//                    return true;
+//                }
+//                if (values[i] == values[i+1]) {
+//                    count++;
+//                }
+//                else if (values[i] != values[i+1]) {
+//                    count = 1;
+//                }
+//            }
+//            return false;
+//
+//        }
+
+    //problem 7
+//    public static void main(String[] args) {
+//            Scanner input = new Scanner(System.in);
+//            int[] arr = new int[10];
+//            System.out.println("Enter " + 10 + " integers:");
+//            for (int i = 0; i<10; i++) {
+//                arr[i] = input.nextInt();
+//            }
+//            int[] godars = removeDuplicates(arr);
+//            for (int i = 0; i < godars.length; i++) {
+//                System.out.print(godars[i] + " ");
+//            }
+//    }
+//    public static int[] removeDuplicates(int[] arr) {
+//        int[] goodarr = new int[10];
+//        for (int i = 0; i < arr.length-1; i++) {
+//            for (int j = 0; j < arr.length - i- 1; j++) {
+//                if (arr[j] > arr[j + 1]) {
+//                    int temp = arr[j];
+//                    arr[j] = arr[j + 1];
+//                    arr[j + 1] = temp;
+//                }
+//
+//            }
+//        }
+//        goodarr[0] = arr[0];
+//        int counter = 1;
+//        for (int i = 0; i<9; i++) {
+//            if (arr[i] != arr[i+1]) {
+//                goodarr[counter] = arr[i+1];
+//                counter++;
+//            }
+//        }
+//        int[] result = new int[counter];
+//        for (int i = 0; i < counter; i++) {
+//            result[i] = goodarr[i];
+//        }
+//
+//        return result;
+//    }
+
 }
