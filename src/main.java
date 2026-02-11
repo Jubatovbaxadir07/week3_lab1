@@ -164,4 +164,75 @@ public class main {
 //        return result;
 //    }
 
+    //Problem 8
+//        public static void main(String[] args){
+//        Scanner input = new Scanner(System.in);
+//        System.out.print("Enter a string: ");
+//        String s = input.nextLine();
+//        System.out.println("Vowels: " + countVowels(s));
+//        System.out.print("Consonants: " + countConsonants(s));
+//    }
+//    public static int countVowels(String s){
+//            int count = 0;
+//                for (int i = 0; i<s.length(); i++) {
+//                    if (Character.isLetter(s.charAt(i))){
+//                        if (s.charAt(i) == 'a' || s.charAt(i) == 'o' ||
+//                                s.charAt(i) == 'u' || s.charAt(i) == 'e' ||
+//                                s.charAt(i) == 'i'){
+//                            count++;
+//                        }
+//                    }
+//                }
+//                return count;
+//    }
+//    public static int countConsonants(String s){
+//        int count = 0;
+//        for (int i = 0; i<s.length(); i++) {
+//            if (Character.isLetter(s.charAt(i))){
+//                if (s.charAt(i) != 'a' && s.charAt(i) != 'o' &&
+//                        s.charAt(i) != 'u' && s.charAt(i) != 'e' &&
+//                        s.charAt(i) != 'i'){
+//                    count++;
+//                }
+//            }
+//        }
+//        return count;
+//    }
+
+    //Prob;em 9
+//    public static void main(String[] args) {
+//            Scanner input = new Scanner(System.in);
+//            System.out.print("Enter array size: ");
+//            int n = input.nextInt();
+//            int[] arr = new int[n];
+//            System.out.println("Enter " + n + " integers:");
+//            for (int i = 0; i<n; i++) {
+//                arr[i] = input.nextInt();
+//            }
+//            System.out.print("Enter k: ");
+//            int k = input.nextInt();
+//            int[] arr2 = rotateLeft(arr, k);
+//            for (int i = 0; i<n; i++) {
+//                System.out.print(arr2[i] + " ");
+//            }
+//    }
+//    public static int[] rotateLeft(int[] arr, int k) {
+//        int[] arr2 = new int[arr.length];
+//        for (int i = k; i<arr.length; i++) {
+//            arr2[i-k] = arr[i];
+//        }
+//        for (int i = 0; i<k; i++) {
+//            arr2[arr.length - k + i] = arr[i];
+//        }
+//        return arr2;
+//    }
+
+    //Problem 10
+    public static void main(String[] args) {
+        String s = "1234-1234 1234 1234";
+        s = s.replace("-", "");
+        s = s.replace(" ", "");
+        long n = Long.parseLong(s);
+        System.out.print(n);
+    }
 }
